@@ -28,6 +28,7 @@ Y座標が0から100に増加している時、その間がベジェ曲線で補
 
 
 # その他
-操作に関しては[動画1](https://twitter.com/oigami013/status/797452424097054720),[動画2](https://twitter.com/oigami013/status/783529861306523648)も参考にしてください。
+操作に関しては[動画1](https://twitter.com/oigami013/status/797452424097054720),[動画2](https://twitter.com/oigami013/status/783529861306523648)も参考にしてください。  
+有志の人が作成した[「EffekseerForMMDの備忘録」 / rn9dfj3 さんの作品 - ニコニ立体](http://3d.nicovideo.jp/works/td28150)も参考にしてください
 
 質問や要望などは、twitter:[@oigami013](https://twitter.com/oigami013), github:[issue](https://github.com/oigami/EffekseerForMMD/issues)にお願いします。
